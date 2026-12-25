@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.env
+backend/users.db
+.DS_Store
+.github/
+.py

@@ -1,0 +1,212 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fusion n Flavor</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #fff8ef;
+            color: #402719;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #d85b32;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 10%;
+            gap: 40px;
+        }
+
+        .hero-content {
+            max-width: 550px;
+        }
+
+        .tag {
+            color: #d85b32;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 55px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        h1 span {
+            color: #d85b32;
+        }
+
+        .description {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #78675a;
+            margin-bottom: 30px;
+        }
+
+        .buttons a {
+            display: inline-block;
+            padding: 14px 30px;
+            margin-right: 12px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .login {
+            background: #d85b32;
+            color: white;
+        }
+
+        .signup {
+            border: 2px solid #d85b32;
+            color: #d85b32;
+        }
+
+        .buttons a:hover {
+            transform: translateY(-3px);
+        }
+
+        .food-art {
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: #f8dfc4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 150px;
+            box-shadow: 0 15px 40px rgba(100, 55, 25, 0.12);
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 25px 8%;
+            flex-wrap: wrap;
+        }
+
+        .feature {
+            background: white;
+            padding: 22px;
+            border-radius: 15px;
+            text-align: center;
+            width: 230px;
+            box-shadow: 0 5px 20px rgba(100, 55, 25, 0.06);
+        }
+
+        .feature h3 {
+            margin: 10px 0;
+            color: #d85b32;
+        }
+
+        .feature p {
+            color: #78675a;
+            font-size: 14px;
+        }
+
+        @media(max-width: 750px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+
+            .food-art {
+                width: 230px;
+                height: 230px;
+                font-size: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">🍴 Fusion n Flavor</div>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-content">
+            <div class="tag">WELCOME TO YOUR KITCHEN</div>
+
+            <h1>
+                Cook Something
+                <span>Delicious!</span>
+            </h1>
+
+            <p class="description">
+                Have ingredients but don't know what to cook?
+                Let Fusion n Flavor help you discover delicious
+                recipes using ingredients already in your kitchen.
+            </p>
+
+            <div class="buttons">
+                <a href="/login" class="login">Login</a>
+                <a href="/signup" class="signup">Get Started</a>
+            </div>
+        </div>
+
+        <div class="food-art">
+            🍲
+        </div>
+
+    </section>
+
+    <section class="features">
+
+        <div class="feature">
+            <div style="font-size:35px;">🥕</div>
+            <h3>Your Ingredients</h3>
+            <p>Enter the ingredients you have at home.</p>
+        </div>
+
+        <div class="feature">
+            <div style="font-size:35px;">🤖</div>
+            <h3>Smart Suggestions</h3>
+            <p>Discover recipes with AI-powered recommendations.</p>
+        </div>
+
+        <div class="feature">
+            <div style="font-size:35px;">👨‍🍳</div>
+            <h3>Start Cooking</h3>
+            <p>Explore recipes and try something new.</p>
+        </div>
+
+    </section>
+
+</body>
+</html>
